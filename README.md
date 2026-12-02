@@ -5,7 +5,6 @@
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Python Version](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![Code Style: Black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
-[![Follow on Medium](https://img.shields.io/badge/Read%20the%20Blog-Medium-black?logo=medium)](https://medium.com/@fareedkhandev/e48b8b39cc9e)
 
 **An open-source implementation of AlphaEvolve-inspired architecture for tackling complex, multi-day engineering and scientific discovery tasks with an AI-native engineering team.**
 
@@ -121,7 +120,7 @@ longhorizon/
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/FareedKhan-dev/ai-long-task.git
+    git clone https://github.com/apple-star18/ai-long-task.git
     cd ai-long-task
     ```
 
